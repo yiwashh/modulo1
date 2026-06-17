@@ -1,0 +1,144 @@
+/* ============================================================
+   styles.css — TechStore
+   Estilos personalizados y reutilizables para todos los
+   productos del listado principal.
+   Cambiando estos valores se actualiza TODA la grilla de una vez.
+   ============================================================ */
+
+/* ---- Variables de diseño ---- */
+:root {
+  --color-primario: #0d6efd;
+  --color-acento: #0a58ca;
+  --producto-bg: #ffffff;
+  --producto-borde: #dee2e6;
+  --producto-sombra: 0 4px 16px rgba(0, 0, 0, 0.10);
+  --producto-radius: 10px;
+  --producto-padding: 1.75rem;
+  --btn-color: #ffffff;
+  --footer-bg: #1a1a2e;
+}
+
+/* ---- Jumbotron personalizado ---- */
+.jumbotron.bg-primary {
+  background: linear-gradient(135deg, var(--color-primario), var(--color-acento)) !important;
+  border-radius: 0;
+}
+
+/* ============================================================
+   ESTILOS REUTILIZABLES PARA TARJETAS DE PRODUCTO
+   Todos los productos comparten estas clases.
+   Modificar aquí afecta a toda la lista de productos.
+   ============================================================ */
+
+/* Tarjeta contenedora — flex column para que el botón quede abajo */
+.producto-card {
+  background-color: var(--producto-bg);
+  border: 1px solid var(--producto-borde);
+  border-radius: var(--producto-radius);
+  box-shadow: var(--producto-sombra);
+  padding: var(--producto-padding);
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Efecto hover: eleva la tarjeta */
+.producto-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* Icono / emoji del producto */
+.producto-icon {
+  font-size: 2.5rem;
+  margin-bottom: 0.75rem;
+}
+
+/* Titulo del producto */
+.producto-titulo {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #212529;
+  margin-bottom: 0.5rem;
+}
+
+/* Descripcion del producto */
+.producto-descripcion {
+  font-size: 0.9rem;
+  color: #6c757d;
+  flex-grow: 1;         /* empuja el botón al fondo de la tarjeta */
+  margin-bottom: 1.25rem;
+  line-height: 1.6;
+}
+
+/* Boton de producto — todos los botones se actualizan desde aquí */
+.btn-producto {
+  background-color: var(--color-primario);
+  color: var(--btn-color);
+  border: none;
+  border-radius: 6px;
+  padding: 0.45rem 1.1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+  align-self: flex-start;
+  transition: background-color 0.2s ease;
+}
+
+.btn-producto:hover {
+  background-color: var(--color-acento);
+  color: var(--btn-color);
+  text-decoration: none;
+}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+
+.footer-principal {
+  background-color: var(--footer-bg);
+}
+
+.footer-titulo {
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+  color: #e0e0e0;
+}
+
+.footer-texto {
+  font-size: 0.875rem;
+  color: #adb5bd;
+  line-height: 1.8;
+}
+
+.footer-address {
+  font-size: 0.875rem;
+  color: #adb5bd;
+  line-height: 1.8;
+  font-style: normal;   /* quita la cursiva que aplica <address> por defecto */
+}
+
+.footer-link {
+  color: #74b9ff;
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.footer-hr {
+  border-color: rgba(255, 255, 255, 0.15);
+  margin-top: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.footer-copy {
+  font-size: 0.8rem;
+  color: #6c757d;
+}

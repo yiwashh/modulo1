@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>TechStore - Tu tienda de tecnología</title>
+
+  <!-- Bootstrap CSS desde node_modules -->
+  <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+
+  <!-- Estilos personalizados -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <a class="navbar-brand" href="#">TechStore</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item"><a class="nav-link" href="#">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Productos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== JUMBOTRON ===== -->
+  <div class="jumbotron jumbotron-fluid text-center text-white bg-primary mb-0">
+    <div class="container">
+      <h1 class="display-4 font-weight-bold">TechStore</h1>
+      <p class="lead">La mejor selección de tecnología al alcance de tus manos.</p>
+      <a class="btn btn-light btn-lg" href="#productos" role="button">Ver productos</a>
+    </div>
+  </div>
+
+  <!-- ===== SECCIÓN: CARACTERÍSTICAS ===== -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">¿Por qué elegirnos?</h2>
+
+      <p>
+        <strong>Envíos rápidos y seguros:</strong> Todos nuestros productos se despachan en un plazo máximo de 48 horas hábiles.
+        Trabajamos con las mejores empresas de logística para garantizar que tu pedido llegue en perfectas condiciones y en el
+        tiempo prometido, sin importar en qué ciudad te encuentres.
+      </p>
+
+      <p>
+        <strong>Garantía oficial en todos los productos:</strong> Comercializamos únicamente artículos con garantía de
+        fábrica y respaldo del fabricante. Cada compra incluye soporte técnico posventa, y en caso de defectos, gestionamos
+        el reemplazo o la devolución de forma ágil y sin complicaciones para el cliente.
+      </p>
+
+      <p>
+        <strong>Precios competitivos y múltiples medios de pago:</strong> Actualizamos nuestros precios diariamente para
+        ofrecerte las mejores ofertas del mercado. Aceptamos tarjetas de crédito y débito, transferencias bancarias,
+        efectivo y billeteras virtuales, con opciones de financiación en hasta 12 cuotas sin interés.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== SECCIÓN: LISTADO DE PRODUCTOS (grilla flex) ===== -->
+  <section id="productos" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-4">Nuestros Productos</h2>
+
+      <!-- Fila con display flex (punto 6: grilla transformada a flex) -->
+      <div class="row d-flex flex-wrap">
+
+        <!-- Producto 1 -->
+        <div class="col-12 col-md-6 col-lg-4 mb-4 d-flex">
+          <div class="producto-card">
+            <div class="producto-icon">💻</div>
+            <h5 class="producto-titulo">Laptop UltraBook Pro</h5>
+            <p class="producto-descripcion">Procesador Intel Core i7 de 12ª generación, 16 GB RAM DDR5, SSD NVMe de 512 GB y pantalla Full HD de 15.6". Ideal para trabajo, estudio y entretenimiento.</p>
+            <a href="#" class="btn btn-producto">Ver detalles</a>
+          </div>
+        </div>
+
+        <!-- Producto 2 -->
+        <div class="col-12 col-md-6 col-lg-4 mb-4 d-flex">
+          <div class="producto-card">
+            <div class="producto-icon">📱</div>
+            <h5 class="producto-titulo">Smartphone Galaxy Z</h5>
+            <p class="producto-descripcion">Pantalla AMOLED 6.7", cámara triple de 108 MP, batería de 5000 mAh con carga rápida de 65 W y resistencia al agua IP68. Android 14 de fábrica.</p>
+            <a href="#" class="btn btn-producto">Ver detalles</a>
+          </div>
+        </div>
+
+        <!-- Producto 3 -->
+        <div class="col-12 col-md-6 col-lg-4 mb-4 d-flex">
+          <div class="producto-card">
+            <div class="producto-icon">🎧</div>
+            <h5 class="producto-titulo">Auriculares NoisePro 500</h5>
+            <p class="producto-descripcion">Cancelación activa de ruido, sonido Hi-Fi con drivers de 40 mm, autonomía de 30 horas y conectividad Bluetooth 5.3. Plegables y con estuche rígido.</p>
+            <a href="#" class="btn btn-producto">Ver detalles</a>
+          </div>
+        </div>
+
+        <!-- Producto 4 -->
+        <div class="col-12 col-md-6 col-lg-4 mb-4 d-flex">
+          <div class="producto-card">
+            <div class="producto-icon">🖥️</div>
+            <h5 class="producto-titulo">Monitor 4K CurvedView</h5>
+            <p class="producto-descripcion">Panel VA curvo de 32", resolución 3840×2160, 144 Hz, tiempo de respuesta de 1 ms y compatible con HDR400. Perfecto para diseño gráfico y gaming.</p>
+            <a href="#" class="btn btn-producto">Ver detalles</a>
+          </div>
+        </div>
+
+        <!-- Producto 5 -->
+        <div class="col-12 col-md-6 col-lg-4 mb-4 d-flex">
+          <div class="producto-card">
+            <div class="producto-icon">⌨️</div>
+            <h5 class="producto-titulo">Teclado Mecánico RGB</h5>
+            <p class="producto-descripcion">Switches Cherry MX Red, retroiluminación RGB por tecla, formato TKL sin numpad, construcción en aluminio y cable USB-C desmontable. Anti-ghosting completo.</p>
+            <a href="#" class="btn btn-producto">Ver detalles</a>
+          </div>
+        </div>
+
+        <!-- Producto 6 -->
+        <div class="col-12 col-md-6 col-lg-4 mb-4 d-flex">
+          <div class="producto-card">
+            <div class="producto-icon">🖱️</div>
+            <h5 class="producto-titulo">Mouse Inalámbrico ErgoMax</h5>
+            <p class="producto-descripcion">Diseño ergonómico para uso diario, sensor óptico de 3200 DPI, receptor USB de 2.4 GHz, batería de larga duración (hasta 18 meses) y 7 botones programables.</p>
+            <a href="#" class="btn btn-producto">Ver detalles</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer-principal text-white pt-5 pb-3">
+    <div class="container">
+      <div class="row">
+
+        <!-- Izquierda: información del comercio + address -->
+        <div class="col-12 col-md-4 text-left mb-4">
+          <h5 class="footer-titulo">TechStore</h5>
+          <p class="footer-texto">Tu tienda de confianza para productos tecnológicos de alta gama al mejor precio del mercado.</p>
+          <address class="footer-address">
+            <strong>Dirección comercial:</strong><br>
+            Av. Tecnología 1234, Piso 3<br>
+            Buenos Aires, Argentina (C1425)<br>
+            <abbr title="Teléfono">Tel:</abbr> +54 11 4567-8900<br>
+            <a href="mailto:ventas@techstore.com" class="footer-link">ventas@techstore.com</a>
+          </address>
+        </div>
+
+        <!-- Centro: horarios y enlace -->
+        <div class="col-12 col-md-4 text-center mb-4">
+          <h5 class="footer-titulo">Horarios de atención</h5>
+          <ul class="list-unstyled footer-texto">
+            <li>Lunes a Viernes: 9:00 – 18:00</li>
+            <li>Sábados: 10:00 – 14:00</li>
+            <li>Domingos: Cerrado</li>
+          </ul>
+          <p class="footer-texto mt-3">
+            <a href="#" class="footer-link">Política de privacidad</a> ·
+            <a href="#" class="footer-link">Términos y condiciones</a>
+          </p>
+        </div>
+
+        <!-- Derecha: redes sociales -->
+        <div class="col-12 col-md-4 text-md-right text-center mb-4">
+          <h5 class="footer-titulo">Seguinos en redes</h5>
+          <ul class="list-unstyled footer-texto">
+            <li><a href="#" class="footer-link">📘 Facebook: /TechStoreAR</a></li>
+            <li><a href="#" class="footer-link">📸 Instagram: @techstore.ar</a></li>
+            <li><a href="#" class="footer-link">🐦 Twitter/X: @TechStoreAR</a></li>
+            <li><a href="#" class="footer-link">▶️ YouTube: TechStore Canal</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Línea divisora y copyright -->
+      <hr class="footer-hr">
+      <p class="text-center footer-copy mb-0">
+        &copy; 2026 TechStore · Todos los derechos reservados.
+      </p>
+    </div>
+  </footer>
+
+  <!-- jQuery desde node_modules -->
+  <script src="node_modules/jquery/dist/jquery.slim.min.js"></script>
+  <!-- Popper.js desde node_modules -->
+  <script src="node_modules/popper.js/dist/umd/popper.min.js"></script>
+  <!-- Bootstrap JS desde node_modules -->
+  <script src="node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+
+</body>
+</html>
